@@ -5,9 +5,9 @@
   "main": "dist/server.js",
   "type": "module",
   "scripts": {
-    "start": "node dist/server.js",
-    "build": "tsc",
-    "dev": "tsx watch src/server.ts",
+    "start": "node init && node dist/server.js",
+    "build": "node init && tsc",
+    "dev": "node init && tsx watch src/server.ts",
     "add:questions": "ts-node --esm src/addQuestions.ts"
   },
   "keywords": [],
